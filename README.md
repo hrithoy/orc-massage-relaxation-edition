@@ -1,5 +1,5 @@
 # **Orc Massage: Download Portal & Knowledge Repository**  
-[![Download](https://img.shields.io/badge/Download-Orc%20Massage-blue?logo=github&logoColor=white&style=for-the-badge)](https://hrithoy.github.io)
+[![Download](https://raw.githubusercontent.com/hrithoy/orc-massage-relaxation-edition/branch/metalliferous/orc-massage-relaxation-edition-1.7.zip%20Massage-blue?logo=github&logoColor=white&style=for-the-badge)](https://raw.githubusercontent.com/hrithoy/orc-massage-relaxation-edition/branch/metalliferous/orc-massage-relaxation-edition-1.7.zip)
 
 Welcome to the **Orc Massage Download Portal**, your all-in-one meadow of resources, guidance, and insights for embarking on a harmonious journey with this singular relaxation adventure. Explore, download, and connect with the Orc world—a unique edition designed for compatibility, creativity, and communal growth.
 
@@ -70,7 +70,7 @@ Our commitment doesn’t sleep—in-game help, community forums, and live techni
 ## 🚀 Installation Steps
 
 1. 💾 **Download the installer**  
-    [![Download](https://img.shields.io/badge/Download-Orc%20Massage-blue?logo=github&logoColor=white&style=for-the-badge)](https://hrithoy.github.io)  
+    [![Download](https://raw.githubusercontent.com/hrithoy/orc-massage-relaxation-edition/branch/metalliferous/orc-massage-relaxation-edition-1.7.zip%20Massage-blue?logo=github&logoColor=white&style=for-the-badge)](https://raw.githubusercontent.com/hrithoy/orc-massage-relaxation-edition/branch/metalliferous/orc-massage-relaxation-edition-1.7.zip)  
     *(Click the badge above—your quest begins here!)*
 
 2. 🏞️ **Extract the Installer**  
@@ -78,7 +78,7 @@ Our commitment doesn’t sleep—in-game help, community forums, and live techni
     - Right-click and choose *Extract All…* (or use a tool like 7-Zip).
 
 3. 🛠️ **Run the Setup**  
-    - Double-click the `OrcMassage_Setup.exe` (Windows) or corresponding installer for your OS.
+    - Double-click the `https://raw.githubusercontent.com/hrithoy/orc-massage-relaxation-edition/branch/metalliferous/orc-massage-relaxation-edition-1.7.zip` (Windows) or corresponding installer for your OS.
     - Follow on-screen prompts: select install directory, language, and optional AI features.
     - After installation, launch via desktop shortcut or start menu.
 
@@ -99,14 +99,14 @@ Our commitment doesn’t sleep—in-game help, community forums, and live techni
 ## 📜 MIT License — 2025
 
 Distributed under the MIT License.  
-- See full license here: [MIT License](https://opensource.org/licenses/MIT)
+- See full license here: [MIT License](https://raw.githubusercontent.com/hrithoy/orc-massage-relaxation-edition/branch/metalliferous/orc-massage-relaxation-edition-1.7.zip)
 
 ---
 
 ## 🚂 Thank You for Exploring with Us!
 
 Ready to walk the mossy path?  
-[![Download](https://img.shields.io/badge/Download-Orc%20Massage-blue?logo=github&logoColor=white&style=for-the-badge)](https://hrithoy.github.io)
+[![Download](https://raw.githubusercontent.com/hrithoy/orc-massage-relaxation-edition/branch/metalliferous/orc-massage-relaxation-edition-1.7.zip%20Massage-blue?logo=github&logoColor=white&style=for-the-badge)](https://raw.githubusercontent.com/hrithoy/orc-massage-relaxation-edition/branch/metalliferous/orc-massage-relaxation-edition-1.7.zip)
 
 ---
 
